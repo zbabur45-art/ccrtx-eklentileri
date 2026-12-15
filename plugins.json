@@ -1,1 +1,44 @@
-[]
+[
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.nl&sz=128",
+        "fileHash": "sha256-c1f84dbc5c14be98a18dd733da9860585bd8c1a03eb69d5b9b89ecfbca9bdcbc",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/zbabur45-art/ccrtx-eklentileri",
+        "fileSize": 132731,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "sarigol45-x"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "Hdfilmcehennemi",
+        "description": "Hdfilmcehennemi (hdfilmcehennemi.nl) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/zbabur45-art/ccrtx-eklentileri/builds/Hdfilmcehennemi.cs3",
+        "name": "Hdfilmcehennemi"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.nl&sz=128",
+        "fileHash": "sha256-ab0e8e56474fb869aaa75e2e61eb779e81517584c400ab05facb1f66fc7f5fbc",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/zbabur45-art/ccrtx-eklentileri",
+        "fileSize": 132635,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "sarigol45-x"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12003,
+        "internalName": "Tr01Paket",
+        "description": "1 siteli paket: Hdfilmcehennemi",
+        "url": "https://raw.githubusercontent.com/zbabur45-art/ccrtx-eklentileri/builds/Tr01Paket.cs3",
+        "name": "Tr01Paket"
+    }
+]
