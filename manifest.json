@@ -1,0 +1,30 @@
+{
+  "name": "ccrtx Eklentilerim",
+  "version": "2026.12.15",
+  "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri",
+  "author": "sarigol45-x",
+  "scrapers": [
+    {
+      "id": "hdfilmcehennemi",
+      "name": "Hdfilmcehennemi",
+      "description": "hdfilmcehennemi.nl — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "sarigol45-x",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/hdfilmcehennemi.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.nl&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    }
+  ]
+}
