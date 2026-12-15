@@ -1,2 +1,16 @@
-# ccrtx-eklentileri
-Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri
+# ccrtx Eklentilerim
+
+Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; GitHub Actions her değişiklikte CloudStream ve Nuvio eklentilerini `builds` dalına derler.
+
+## CloudStream
+- Depo: `https://raw.githubusercontent.com/zbabur45-art/ccrtx-eklentileri/builds/repo.json`
+- Tek dokunuş: [cloudstreamrepo://raw.githubusercontent.com/zbabur45-art/ccrtx-eklentileri/builds/repo.json](cloudstreamrepo://raw.githubusercontent.com/zbabur45-art/ccrtx-eklentileri/builds/repo.json)
+
+## Nuvio
+- Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/zbabur45-art/ccrtx-eklentileri/builds/manifest.json`
+
+## Siteler (1)
+- Hdfilmcehennemi — https://www.hdfilmcehennemi.nl
+
+## Paketler
+- tr01: hdfilmcehennemi
